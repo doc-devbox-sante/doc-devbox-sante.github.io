@@ -1,0 +1,24 @@
+﻿couloir;famille;titre;description;socle
+SFP;Annuaire santé;Annuaire santé;Intégrer l'extraction publique de l'annuaire santé, en création et en mise à jour, à fréquence paramétrable;1
+SFP;Appli Carte Vitale;Appli Carte Vitale;Être agréé CNDA pour l'ApCV (Addendum 8);1
+SFP;CDA et vaccination;CDA et vaccination;"Produire, afficher, trier et versionner les documents Ségur en CDA R2 N1/N3 avec PDF/A ; note de vaccination et catalogue des vaccins";1
+SFP;DMP;DMP;Homologation CNDA, alimentation automatique et différée, consultation et recherche, suppression et mises à jour, consentement et masquage, traçabilité des accès;1
+SFP;INS;INS;Appel du téléservice INSi, vérification et mise à jour des identités, statuts et attributs, lieu de naissance, identité non qualifiée, identito-vigilance (RNIV);1
+SFP;MSSanté;MSSanté;Connexion aux opérateurs (SMTP/IMAP, TLS, en-têtes X-MSS), envoi et réception de messages et de documents CDA, envoi vers Mon espace santé, recherche dans l'annuaire, traces;1
+SFP;Ordonnance numérique;Ordonnance numérique;Agrément et homologation CNDA de l'ON par métier, intégration au workflow, PDF avec QR code, envoi au DMP;1
+SFP;ProSanté Connect;ProSanté Connect;Configurer PSC comme fournisseur d'identité, rapprocher les comptes, afficher la mire PSC, être habilité à l'espace de confiance;1
+SFP;Sécurité (éditeur);Sécurité (éditeur);Démarche SSI : responsables, sensibilisation, documentation, veille CVE, comptes, sessions, sauvegardes;1
+SFP;Autres;Autres (indicateurs, label e-santé);Statistiques d'usage demandées, label e-santé (non-visibilité d'un document, liste des professionnels);1
+MS;Annuaire santé;Annuaire santé;Intégrer l'extraction publique de l'annuaire santé, en création et en mise à jour, à fréquence paramétrable;1
+MS;CDA et vaccination;CDA et vaccination;Produire, afficher et versionner les documents Ségur en CDA R2 avec PDF/A (synthèse médicale, fiche de transfert vers les urgences, note de vaccination, TROD);1
+MS;Cœur de métier (DUI);Cœur de métier (DUI);Fonctions du dossier usager informatisé : pré-admission, admission, prise en charge, évaluation, dossier de soin, projet personnalisé, agenda, listes, accès usager, sortie, administration;0
+MS;DMP;DMP;Homologation CNDA, alimentation automatique et différée, consultation, historique, suppression, consentement, masquage, traçabilité des accès;1
+MS;INS;INS;Appel du téléservice INSi, vérification et mise à jour des identités, statuts et attributs, lieu de naissance, identito-vigilance (RNIV);1
+MS;Interopérabilité SI-SIAO;Interopérabilité SI-SIAO;Échanges avec le SI SIAO : API MENAGE, référentiels, besoins résidentiels et d'accompagnement, transmission, gestion des erreurs, traçabilité;0
+MS;Interopérabilité ViaTrajectoire;Interopérabilité ViaTrajectoire;Notifications d'orientation, échanges d'interopérabilité SI-SdO / SI-ESMS et authentification avec ViaTrajectoire;0
+MS;MSSanté;MSSanté;Connexion aux opérateurs (SMTP/IMAP, TLS, en-têtes X-MSS), envoi et réception de messages et de documents CDA, envoi vers Mon espace santé, recherche dans l'annuaire, traces;1
+MS;Ordonnance numérique;Ordonnance numérique;Agrément et homologation CNDA de l'ordonnance numérique, intégration au workflow, PDF avec QR code, envoi au DMP;1
+MS;ProSanté Connect;ProSanté Connect;Configurer PSC comme fournisseur d'identité, rapprocher les comptes, afficher la mire PSC, être habilité à l'espace de confiance;1
+MS;Reporting;Reporting;Remontées vers SIDOBA, rapports RAMA et SSIAD, MaturiN-SMS, indicateurs ESMS Numérique, gestion des places;0
+MS;Sécurité (éditeur);Sécurité (éditeur);Démarche SSI : responsables, sensibilisation, documentation, veille, comptes, sessions, sauvegardes, test d'intrusion;1
+MS;Autres;Autres;Portabilité des données, statistiques d'usage, lien vers l'état des services numériques;1

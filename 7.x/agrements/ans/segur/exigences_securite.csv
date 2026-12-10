@@ -1,0 +1,15 @@
+﻿id;couloirs;famille;sous_categorie;description;composant_devbox;poids;couverture_pct
+SSI/GEN.01;MS SFP;Sécurité (éditeur);–;Identifier les responsables sécurité dans les équipes;Éditeur (organisation);1;0
+SSI/GEN.02.BIS;MS SFP;Sécurité (éditeur);–;Sensibilisation générale à la sécurité des SI;Éditeur (organisation);1;0
+SSI/GEN.03.BIS;MS SFP;Sécurité (éditeur);–;Exigences en cas d'hébergement par l'industriel;Éditeur (organisation);2;0
+SSI/GEN.11;MS SFP;Sécurité (éditeur);–;Documentation des bonnes pratiques d'exploitation sécurisée;Éditeur (organisation);2;0
+SSI/GEN.20;MS SFP;Sécurité (éditeur);–;Veille sur les vulnérabilités des composants;Éditeur (organisation);2;0
+SSI/IAM.92;MS SFP;Sécurité (éditeur);–;Gestion des comptes d'administration;Éditeur (organisation);2;0
+SSI/IE.33;MS SFP;Sécurité (éditeur);–;Gérer RPPS et attributs d'un professionnel;Éditeur (organisation);1;0
+SSI/IE.38;MS SFP;Sécurité (éditeur);–;Permettre au professionnel de fermer sa session;Éditeur (IHM);1;0
+SSI/IE.58;MS SFP;Sécurité (éditeur);–;Verrouillage après 2 h d'inactivité maximum;Éditeur (IHM);1;0
+SSI/GEN.21.BIS;MS SFP;Sécurité (éditeur);–;Procédure de sauvegarde et de restauration;Éditeur (organisation);2;0
+SSI/IAM.91;MS SFP;Sécurité (éditeur);–;Traçabilité du cycle de vie des comptes (centres de santé);Éditeur (organisation);2;0
+SSI/GEN.18;MS;Sécurité (éditeur);–;Test d'intrusion par un prestataire qualifié (PASSI);Éditeur (organisation);5;0
+SSI/IE.56;MS;Sécurité (éditeur);–;Vérifier les coordonnées lors de l'association à l'identité du professionnel;Éditeur (organisation);1;0
+SSI/IE.57;MS;Sécurité (éditeur);–;Notifier la modification des coordonnées d'un professionnel;Éditeur (organisation);1;0

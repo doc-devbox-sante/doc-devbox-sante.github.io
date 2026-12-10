@@ -1,0 +1,8 @@
+﻿id;couloirs;famille;sous_categorie;description;composant_devbox;poids;couverture_pct
+TBB.INS.02;SFP;Autres;–;Fournir les statistiques d'usage INS demandées (par RPPS, FINESS);Éditeur (données);3;0
+LABEL.04;SFP;Autres;–;Étiqueter la non-visibilité d'un document pour l'exclure du partage;Éditeur (données);2;0
+LABEL.06;SFP;Autres;–;Gérer la liste des professionnels de la structure;Éditeur (données);2;0
+LGC.MDV.07;SFP;Autres;–;Fournir les statistiques d'usage demandées au DSR;Éditeur (données);3;0
+PORT/va1.01;MS;Autres;–;Export de l'historique des données pour la portabilité;Éditeur (données);5;0
+STATPP.01;MS;Autres;–;Lien paramétrable vers l'état des services numériques en santé;Éditeur (IHM);1;0
+TBB.INS.01;MS;Autres;–;Statistiques d'usage INS (file active, identités qualifiées);Éditeur (données);3;0

@@ -1,0 +1,8 @@
+﻿id;couloirs;famille;sous_categorie;description;composant_devbox;poids;couverture_pct
+PSC.01;SFP;ProSanté Connect;–;Configurer PSC comme fournisseur d'identité;eProxy;2;75
+PSC.02;SFP;ProSanté Connect;–;Rapprocher les comptes utilisateurs et l'identité PSC;eProxy;3;50
+PSC.08;MS SFP;ProSanté Connect;–;Paramétrer l'acr_values de la demande d'authentification;eProxy;1;100
+PSC.14;MS SFP;ProSanté Connect;–;Être habilité éditeur de Logiciel utilisateur à l'espace de confiance;Éditeur (démarche);20;25
+PSC.16;MS SFP;ProSanté Connect;–;Être habilité éditeur de Proxy e-Santé à l'espace de confiance;eProxy;50;100
+PSC.15;SFP;ProSanté Connect;–;Afficher par défaut la mire d'authentification PSC;Éditeur (IHM);1;0
+PSC/va1.01;MS;ProSanté Connect;–;Implémenter l'identification électronique par ProSanté Connect;eProxy;2;75

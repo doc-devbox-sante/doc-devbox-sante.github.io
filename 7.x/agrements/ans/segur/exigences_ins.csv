@@ -1,0 +1,45 @@
+﻿id;couloirs;famille;sous_categorie;description;composant_devbox;poids;couverture_pct
+SENTINELLE.02;SFP;INS;–;Gestion de l'identité locale non encore qualifiée;INSi + Éditeur;3;50
+SENTINELLE.05;MS SFP;INS;–;Réessai de récupération INSi sans code lieu de naissance;INSi + Éditeur;2;50
+SENTINELLE.07;MS SFP;INS;–;Cas « aucune identité trouvée » à la récupération INSi;INSi + Éditeur;2;50
+SENTINELLE.19;SFP;INS;–;Qualification de l'identité en 1 clic;Éditeur (IHM);2;0
+INS/PSC.50;MS SFP;INS;–;Appeler INSi via API Pro Santé Connectée;INSi + eProxy;2;100
+INS.01;MS SFP;INS;–;Implémenter les référentiels INSEE de codes géographiques;Annuaire;2;50
+INS.02;MS SFP;INS;–;Cas où le code INSEE du lieu de naissance n'est pas renseigné par INSi;INSi + Éditeur;1;25
+INS.03;MS SFP;INS;–;Cas d'un code INSEE inconnu du référentiel de l'éditeur;INSi + Éditeur;1;25
+INS.04;SFP;INS;–;Enregistrer une identité récupérée par l'Appli Carte Vitale;ApCV + INSi;1;25
+INS.05;MS SFP;INS;–;Ne pas pré-remplir par défaut le lieu de naissance;Éditeur (IHM);1;0
+INS.06;MS SFP;INS;–;Ne pas utiliser le COG du lieu de naissance en première intention;Éditeur (IHM);1;0
+INS.13;MS SFP;INS;–;Vérification des identités en tâche de fond;INSi;2;50
+INS.14;MS SFP;INS;–;Affichage à la recherche d'une identité existante;Éditeur (IHM);1;0
+INS.15;MS SFP;INS;–;Vérification en tâche de fond des identités qualifiées;INSi;2;50
+INS.17;SFP;INS;–;Stocker et tracer les informations d'identité récupérées;INSi (logs);2;25
+INS.19;SFP;INS;–;Traitement d'un retour INSi « 00 » (identité unique);INSi + Éditeur;2;25
+SENTINELLE.20;MS SFP;INS;–;Obtenir une identité via la réception d'un document avec INS;Outils CDA + INSi;3;25
+INS.22;SFP;INS;–;Qualification automatique quand le NIR est connu;INSi + Éditeur;2;25
+INS.24;SFP;INS;–;Vérification INSi lors de l'envoi d'un « Certificat, déclaration »;INSi;2;50
+INS/va1.08;MS SFP;INS;–;Appel automatique à INSi pour vérifier les identités;INSi;2;75
+INS/va1.14;SFP;INS;–;Appel INSi en centres de santé;INSi;1;100
+INS/va1.15;MS SFP;INS;–;Diffusion des identités selon le guide d'implémentation INS;Éditeur (données);3;25
+INS/va1.20;SFP;INS;–;Gérer statuts et attributs de l'identité (guide INS);Éditeur (données);3;25
+INS/va1.21;MS SFP;INS;–;Interdire la création d'identité contraire au guide INS;Éditeur (IHM);1;0
+INS/va1.22;MS SFP;INS;–;Ne pas rendre obligatoire un attribut d'identité non requis;Éditeur (IHM);1;0
+INS/va1.23;MS SFP;INS;–;Gérer statuts et attributs de l'identité (guide INS);Éditeur (données);3;25
+INS/va1.25;MS SFP;INS;–;Conformité au RNIV (volet 1 à 4);Éditeur (organisation);5;0
+INS/va1.27;MS SFP;INS;–;Tracer les accès et modifications d'identité;INSi (logs);2;50
+INS/va1.36;MS SFP;INS;–;Conformité au RNIV;Éditeur (organisation);5;0
+INS/va1.44;MS SFP;INS;–;Gérer statuts et attributs de l'identité (guide INS);Éditeur (données);3;25
+INS/va1.47;MS SFP;INS;–;Gestion des statuts si le système est référentiel d'identité;Éditeur (données);3;25
+INS/va1.48;MS SFP;INS;–;Gestion des attributs si le système est référentiel d'identité;Éditeur (données);3;25
+INS/va1.51;MS SFP;INS;–;Mise à jour automatique et systématique via INSi;INSi;2;50
+INS/va1.52;MS SFP;INS;–;Alimenter les champs de l'identité depuis le retour INSi;INSi + Éditeur;2;50
+INS/va1.54;MS SFP;INS;–;Gérer statuts et attributs de l'identité (guide INS);Éditeur (données);3;25
+INS/va1.56;MS SFP;INS;–;Conformité au RNIV;Éditeur (organisation);5;0
+LGC.INS/va1.53;SFP;INS;–;Gérer statuts et attributs de l'identité (guide INS);Éditeur (données);3;25
+INS/va1.26;MS;INS;–;Gérer les justificatifs d'identité et leur degré de confiance;Éditeur (données);3;25
+INS/va1.32;MS;INS;–;Gérer les habilitations d'identito-vigilance (RNIV);Éditeur (organisation);5;0
+INS/va1.46;MS;INS;–;Tracer les partenaires avec lesquels des données avec INS sont échangées;Éditeur (données);3;25
+INS/va1.50;MS;INS;–;Gérer les habilitations d'identito-vigilance (RNIV);Éditeur (organisation);5;0
+INS/va1.59;MS;INS;–;Ne pas transmettre le matricule INS si l'identité n'est pas qualifiée;Éditeur (données);3;25
+INS/va1.60;MS;INS;–;Gérer les traits stricts si le système est référentiel d'identité;Éditeur (données);3;25
+INS/va1.64;MS;INS;–;Insérer l'INS dans le segment PID des messages HL7v2 sortants;PFI-Connect;3;25

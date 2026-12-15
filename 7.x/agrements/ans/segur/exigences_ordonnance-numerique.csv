@@ -1,0 +1,19 @@
+﻿id;couloirs;famille;sous_categorie;description;composant_devbox;poids;couverture_pct
+ORDN/CONF.04;MS SFP;Ordonnance numérique;–;Prescription de produits de santé : PDF avec/sans QR code selon le succès du téléservice, puis envoi au DMP en CDA N1;ePresc + DMP;5;50
+ORDN/CONF.05;MS SFP;Ordonnance numérique;–;Autres prescriptions (SF, IPA) : intégration au workflow puis envoi DMP en CDA N1;ePresc + DMP;3;50
+PP.ON/CONF.11;SFP;Ordonnance numérique;–;Agrément du guide d'intégration ON pédicures-podologues;ePresc;5;50
+OPT.ON/CONF.12;SFP;Ordonnance numérique;–;Agrément du guide d'intégration ON orthoptistes;ePresc;5;50
+PP.ON/PSC.65;SFP;Ordonnance numérique;–;Homologation CNDA ON via API Pro Santé Connectée (pédicures-podologues);ePresc + eProxy;5;50
+OPT.ON/PSC.66;SFP;Ordonnance numérique;–;Homologation CNDA ON via API Pro Santé Connectée (orthoptistes);ePresc + eProxy;5;50
+INF.ON/CONF.08;SFP;Ordonnance numérique;–;Agrément du guide d'intégration ON infirmiers;ePresc;5;50
+INF.ON/CONF.15;SFP;Ordonnance numérique;–;Agrément du guide d'intégration ON infirmiers (variante);ePresc;5;50
+MK.ON/CONF.09;SFP;Ordonnance numérique;–;Agrément du guide d'intégration ON masseurs-kinésithérapeutes;ePresc;5;50
+OPH.ON/CONF.10;SFP;Ordonnance numérique;–;Agrément du guide d'intégration ON orthophonistes;ePresc;5;50
+SF.ON/CONF.13;SFP;Ordonnance numérique;–;Agrément du guide d'intégration ON sages-femmes;ePresc;5;50
+INF.ON/PSC.62;SFP;Ordonnance numérique;–;Homologation CNDA ON via API PSC (infirmiers);ePresc + eProxy;5;50
+INF.ON/PSC.69;SFP;Ordonnance numérique;–;Homologation CNDA ON via API PSC (infirmiers, variante);ePresc + eProxy;5;50
+MK.ON/PSC.63;SFP;Ordonnance numérique;–;Homologation CNDA ON via API PSC (masseurs-kinésithérapeutes);ePresc + eProxy;5;50
+OPH.ON/PSC.64;SFP;Ordonnance numérique;–;Homologation CNDA ON via API PSC (orthophonistes);ePresc + eProxy;5;50
+SF.ON/PSC.67;SFP;Ordonnance numérique;–;Homologation CNDA ON via API PSC (sages-femmes);ePresc + eProxy;5;50
+ON/PSC.60;MS;Ordonnance numérique;–;Homologation CNDA Ordonnance numérique via API PSC (médecins);ePresc + eProxy;5;50
+ORDN/CONF.01;MS;Ordonnance numérique;–;Agrément du guide d'intégration Ordonnance numérique médecins;ePresc;5;50

@@ -1,5 +1,0 @@
-﻿id;couloirs;famille;sous_categorie;description;composant_devbox;poids;couverture_pct
-ANN/va1.01;MS SFP;Annuaire santé;–;Intégrer automatiquement l'extraction publique « PS_LibreAcces_Personne_activite »;Annuaire;5;100
-ANN/va1.02;MS SFP;Annuaire santé;–;Intégrer les données de l'annuaire (création et mise à jour);Annuaire;5;100
-ANN/va1.03;MS SFP;Annuaire santé;–;Intégrer les données de l'annuaire (création et mise à jour);Annuaire;5;100
-ANN/va1.04;MS SFP;Annuaire santé;–;Paramétrer la fréquence d'intégration de l'annuaire;Annuaire;2;100

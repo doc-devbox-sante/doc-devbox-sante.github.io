@@ -1,0 +1,37 @@
+﻿id;couloirs;famille;sous_categorie;description;composant_devbox;poids;couverture_pct
+DMP/ALI/PROG.02;MS SFP;DMP;–;Envoi automatique et différé des documents validés vers le DMP;;5;25
+DMP/ALI/PROG.03;MS SFP;DMP;–;Permettre à l'utilisateur de bloquer ou annuler un envoi programmé;Éditeur (IHM);3;0
+DMP/ALI/PROG.05;MS SFP;DMP;–;Envoi en tâche de fond sans figer l'interface;Éditeur;3;0
+DMP/ALI/PROG.06;MS SFP;DMP;–;Mettre en attente les envois quand le DMP est injoignable;Éditeur;3;0
+DMP/ALI/PROG.07;MS SFP;DMP;–;Rejouer automatiquement les envois en attente au retour de la connexion;DMP;3;25
+DMP/CONF.16;MS SFP;DMP;–;Vérifier puis positionner automatiquement le droit d'accès du professionnel (TD0.2/TD0.4/TD0.3);DMP;2;75
+DMP/UX.13;MS SFP;DMP;–;Informer visuellement dans le dossier patient de l'état du DMP;DMP;2;25
+DMP/UX.14;MS SFP;DMP;–;Afficher les documents du DMP dans le dossier patient sans action de l'utilisateur;Éditeur;3;0
+DMP/UX.14.BIS;SFP;DMP;–;Signe distinctif sur les documents venant du DMP;Éditeur (IHM);1;0
+DMP/UX.14.TER;SFP;DMP;–;Masquer/démasquer des documents pour le patient et ses proches;DMP;2;50
+DMP/UX.27;MS SFP;DMP;–;Recherche et filtre des documents du DMP par critères;DMP;3;50
+DMP/CONF.21;MS SFP;DMP;–;Informer l'utilisateur de l'usage de son RPPS pour la traçabilité nationale;Éditeur (IHM);1;0
+DMP/CONF.14;MS SFP;DMP;–;Respecter le référentiel de sécurité d'accès des professionnels au DMP;DMP;2;100
+DMP/CONF.15;MS SFP;DMP;–;Tracer les accès locaux aux documents stockés;DMP (logs);2;25
+DMP/CONF.22;SFP;DMP;–;Homologation CNDA alimentation en authentification indirecte (centres de santé infirmiers);DMP + eProxy;20;75
+DMP/CONF.06;MS SFP;DMP;–;Enregistrer l'information du patient et son choix par épisode de soin;Éditeur (données);3;0
+DMP/CONF.06.BIS;MS SFP;DMP;–;Tracer l'information du patient et son choix de consultation;Éditeur (données);2;0
+DMP/CONF.09.BIS;MS SFP;DMP;–;Tracer l'opposition du patient à l'alimentation;Éditeur (données);2;0
+DMP/CONF.08;SFP;DMP;–;Homologation CNDA selon le guide d'intégration DMP;DMP;30;100
+DMP/UX.31;MS SFP;DMP;–;Sélectionner un ou plusieurs documents du DMP à intégrer au dossier local;DMP;2;25
+DMP/CONF.03;MS SFP;DMP;–;Supprimer un document du DMP en cas d'erreur (TD3.3c);DMP;2;50
+DMP/HISTO.01;MS SFP;DMP;–;Savoir document par document s'il a déjà été envoyé au DMP;Éditeur (données);2;0
+LGC.DMP/UX.10;SFP;DMP;–;Rester pleinement utilisable pendant les appels aux services numériques;Éditeur;3;0
+DMP/UX.11;MS SFP;DMP;–;Afficher le statut d'identité du patient;Éditeur (IHM);1;0
+DMP/PSC.40;MS SFP;DMP;–;Homologation CNDA DMP (consultation + alimentation) via API PSC;DMP + eProxy;20;75
+DMP/va1.17;SFP;DMP;–;Paramétrer les différentes notions de masquage;DMP;2;50
+LGC.DMP/va1.16;SFP;DMP;–;Interface de gestion des mises à jour dans le DMP;DMP;2;75
+DMP/va1.01;MS;DMP;–;Envoi systématique et automatique des documents Ségur au DMP;;5;25
+DMP/va1.02;MS;DMP;–;Consultation directe du DMP par appel contextuel au Web PS DMP;DMP;2;50
+DMP/va1.16;MS;DMP;–;Interface de gestion des mises à jour dans le DMP (modification, suppression);DMP;2;75
+DOC/va1.24;MS;DMP;–;Paramétrer le masquage et la visibilité des documents pour l'alimentation du DMP;DMP;2;50
+MS.DMP/UX.51;MS;DMP;–;Rendre un document invisible au patient en 2 clics avant envoi au DMP;DMP;2;50
+DMP/CONF.19;MS;DMP;–;Homologation CNDA du profil alimentation en authentification indirecte;DMP + eProxy;20;75
+DMP/HISTO.03;MS;DMP;–;Dater les documents historiques envoyés au DMP à la date métier de l'acte;DMP;2;50
+DMP/HISTO.05;MS;DMP;–;Sélectionner des documents d'épisodes précédents pour alimenter le DMP;Éditeur (IHM);3;0
+DMP/UX.10;MS;DMP;–;Rester pleinement utilisable pendant les appels aux services numériques;Éditeur;3;0

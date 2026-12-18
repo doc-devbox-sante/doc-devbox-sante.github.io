@@ -1,0 +1,53 @@
+﻿id;couloirs;famille;sous_categorie;description;composant_devbox;poids;couverture_pct
+MSS/CONF.04;MS SFP;MSSanté;–;Auto-configuration de la boîte aux lettres;MSS;3;75
+MSS/CONF.21;MS SFP;MSSanté;–;Entête SMTP X-MSS-MES vers la messagerie de Mon espace santé;MSS;1;100
+MSS/UX.32;SFP;MSSanté;–;Écrire à un usager depuis une liste dédiée;Éditeur (IHM);2;0
+MSS/CONF.20;MS SFP;MSSanté;–;Rechercher un correspondant dans l'annuaire à la rédaction du message;MSS + Annuaire;2;75
+MSS/UX.41;MS SFP;MSSanté;–;Recherche multicritères d'adresse dans l'Annuaire Santé;Annuaire;2;25
+MSS/UX.25;SFP;MSSanté;–;Distinguer messages de professionnels et d'usagers dans la liste;Éditeur (IHM);1;25
+MSS/UX.28;SFP;MSSanté;–;Masquer le préfixe technique « XDM/1.0/DDM+ » dans l'objet;MSS;1;25
+MSS/UX.31;SFP;MSSanté;–;Afficher nom de naissance, 1er prénom et matricule INS de l'usager;Éditeur (IHM);1;25
+MSS/CONF.01;MS SFP;MSSanté;–;Connexion à l'API LPS de l'opérateur MSSanté;MSS;2;100
+MSS/CONF.03;MS SFP;MSSanté;–;Suites de chiffrement TLS autorisées uniquement;MSS;5;75
+MSS/CONF.05;MS SFP;MSSanté;–;Envoi de messages en SMTP conforme;MSS;5;100
+MSS/CONF.06;MS SFP;MSSanté;–;Accès aux boîtes aux lettres en IMAP4;MSS;5;100
+MSS/CONF.07;MS SFP;MSSanté;–;Ouverture de connexions SMTP/IMAP sur l'interface BAL personnelle;MSS;5;100
+MSS/CONF.08;MS SFP;MSSanté;–;Traiter les erreurs techniques de connexion SMTP/IMAP;MSS;5;75
+MSS/CONF.10;MS SFP;MSSanté;–;Gérer l'invalidation du Refresh Token PSC;MSS + eProxy;2;50
+MSS/CONF.11;MS SFP;MSSanté;–;Gérer la fin de session IMAP/SMTP décidée par l'opérateur;MSS;2;100
+MSS/CONF.14;MS SFP;MSSanté;–;Entête X-MSS-INS quand une pièce jointe porte une INS;MSS;1;100
+MSS/CONF.15;MS SFP;MSSanté;–;Entête X-MSS-CODECDA pour les pièces jointes CDA;MSS;1;100
+MSS/CONF.16;MS SFP;MSSanté;–;Entête X-MSS-NIL dans tous les courriels;MSS;1;100
+MSS/CONF.22;MS SFP;MSSanté;–;Conserver la dernière CRL non expirée;MSS;2;100
+MSS/CONF.27;MS SFP;MSSanté;–;N'accepter que les certificats IGC Santé « Élémentaire Organisation »;MSS;3;100
+MSS/CONF.28;MS SFP;MSSanté;–;Ne pas stocker durablement l'Access Token PSC;MSS + eProxy;2;100
+MSS/CONF.17;MS SFP;MSSanté;–;Générer des traces fonctionnelles (envoi, consultation, suppression…);MSS;2;0
+MSS/CONF.18;MS SFP;MSSanté;–;Contenu minimal de chaque trace;MSS;1;0
+LGC.MDV.06;SFP;MSSanté;–;Informer l'utilisateur dans la liste transversale des messages reçus;Éditeur (IHM);1;0
+MSS/UX.42;SFP;MSSanté;–;Importer manuellement une archive IHE-XDM ou un PDF;Outils XDM;2;75
+AMBU.MSS/va1.02;SFP;MSSanté;–;Renvoyer un document modifié par MSSanté;MSS;2;50
+MSS/va1.01;SFP;MSSanté;–;Transmettre les documents aux patients à INS qualifiée (Mon espace santé);MSS;2;75
+MSS/va1.08;MS SFP;MSSanté;–;Renseigner les entêtes lors d'une réponse à un courriel;MSS;1;75
+MSS/va1.11;MS SFP;MSSanté;–;Entête Content-Type conforme dans le corps du courriel;MSS;1;75
+MSS/va1.12;MS SFP;MSSanté;–;Entête obligatoire sur tout nouveau courriel;MSS;1;75
+MSS/va1.14;MS SFP;MSSanté;–;Afficher la bonne réception si le destinataire le gère;MSS;2;50
+MSS/va1.15;MS SFP;MSSanté;–;Demander un accusé de réception DSN;MSS;3;75
+MSS/va1.16;MS SFP;MSSanté;–;Libellé signifiant en complément de l'adresse du destinataire;Éditeur (IHM);1;25
+MSS/va1.20;MS SFP;MSSanté;–;Enregistrer l'opposition du patient à l'envoi via MSS patient;Éditeur (données);2;0
+MSS/va1.22;MS SFP;MSSanté;–;Enregistrer l'opposition du patient pour un type de document;Éditeur (données);2;0
+MSS/va1.25;MS SFP;MSSanté;–;Restituer les métadonnées CDA dans la liste des messages reçus;MSS;5;100
+MSS/va1.27;MS SFP;MSSanté;–;Rattacher un document reçu au bon dossier patient;Éditeur ;2;0
+MSS/va1.28;SFP;MSSanté;–;Traiter un document entrant avec entête CDA;MSS + Outils CDA;2;100
+ERGO/va1.05;SFP;MSSanté;–;Messages récents en premier, avec filtres;Éditeur (IHM);1;0
+ERGO/va1.08;SFP;MSSanté;–;Liste de messages reçus transversale depuis la messagerie;Éditeur (IHM);2;0
+MSS/va1.02;MS;MSSanté;–;Renvoyer par MSSanté la nouvelle version d'un document (« annule et remplace »);MSS;2;50
+MSS/va1.09;MS;MSSanté;–;Mention de génération automatique dans les courriels d'une BAL applicative;MSS;1;75
+MSS/va1.17;MS;MSSanté;–;Transmettre automatiquement les documents aux patients à INS qualifiée;MSS;2;75
+MSS/va1.21;MS;MSSanté;–;Transmettre systématiquement les documents aux correspondants de santé par MSSanté;MSS;3;75
+MSS/va1.36;MS;MSSanté;–;Gérer au moins 10 correspondants dans un dossier usager;Éditeur (données);1;0
+MSS/va1.38;MS;MSSanté;–;Tracer les documents reçus modifiés ou supprimés par MSSanté;MSS;2;25
+MSS/va1.39;MS;MSSanté;–;Mettre en évidence les suppressions de documents reçus par MSSanté;Éditeur (IHM);2;0
+MSS/CONF.12;MS;MSSanté;–;Ouverture des connexions SMTP/IMAP sur l'interface BAL applicative;MSS;5;100
+MSS/UX.05;MS;MSSanté;–;Suppression logique d'un document supprimé par MSSanté;MSS;2;25
+MSS/UX.05.BIS;MS;MSSanté;–;Mise à jour logique d'un document remplacé par MSSanté;MSS;2;25
+MSS/UX.37;MS;MSSanté;–;Tracer et historiser les flux sur les documents reçus par MSSanté;MSS;2;0
